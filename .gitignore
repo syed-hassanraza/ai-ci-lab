@@ -6,3 +6,4 @@ ml/model.joblib
 risk_*
 quarantine.txt
 perf/*.json
+.venv-1/
